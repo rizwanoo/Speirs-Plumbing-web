@@ -1,0 +1,6 @@
+{
+  "name": "Robert W. Speirs Plumbing, Inc.",
+  "description": "Family-owned residential and commercial plumbing in Kaysville and Northern Utah since 1961. Plumbing repairs, remodels, new construction, and 24/7 emergency service.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
